@@ -15,6 +15,16 @@ os_learning_package/
 ├── 01_flashcards_advanced.md              ← Advanced topics (32 cards)
 ├── 03_interview_prep.md                   ← Top interview questions & answers
 │
+├── notebooks/                             ← 🆕 INTERACTIVE JUPYTER NOTEBOOKS
+│   ├── 01_synchronization.ipynb              → Race conditions, mutex, semaphores
+│   ├── 02_cpu_scheduling.ipynb               → FCFS, SJF, RR with Gantt charts
+│   ├── 03_deadlock.ipynb                     → RAG, Banker's algorithm, prevention
+│   ├── 04_multithreading.ipynb               → Thread pools, parallel execution
+│   ├── 05_memory_management.ipynb            → First/Best/Worst Fit, Buddy system
+│   ├── 06_virtual_memory.ipynb               → Page replacement algorithms
+│   ├── 07_disk_scheduling.ipynb              → FCFS, SSTF, SCAN with visualization
+│   └── 08_process_fundamentals.ipynb         → Process states, fork, IPC
+│
 ├── 02_coding_challenges/                  ← Learn by coding (8 simulators)
 │   ├── challenge_01_process_scheduler.py      → FCFS, SJF, RR, Priority
 │   ├── challenge_02_page_replacement.py       → FIFO, LRU, Optimal, Clock
@@ -53,6 +63,36 @@ os_learning_package/
 ---
 
 ## How to Use This Package
+
+### 0. Interactive Learning (RECOMMENDED)
+→ **notebooks/** - Jupyter Notebooks
+
+```bash
+cd os_learning_package
+jupyter notebook notebooks/
+# or
+jupyter lab notebooks/
+```
+
+**The most engaging way to learn!** Each notebook includes:
+- Runnable code that demonstrates concepts live
+- Visual ASCII diagrams and animations
+- Fill-in-the-blank coding exercises
+- Interactive quizzes with instant feedback
+- Challenges to test your understanding
+
+| Notebook | Topic | Key Concepts |
+|----------|-------|--------------|
+| 01 | Synchronization | Race conditions, mutex, semaphores, producer-consumer |
+| 02 | CPU Scheduling | FCFS, SJF, Round Robin, Priority, Gantt charts |
+| 03 | Deadlock | 4 conditions, RAG, Banker's algorithm, prevention |
+| 04 | Multithreading | Threads vs processes, thread pools, GIL |
+| 05 | Memory Management | First/Best/Worst Fit, fragmentation, Buddy system |
+| 06 | Virtual Memory | Page tables, FIFO/LRU/Optimal, Belady's anomaly |
+| 07 | Disk Scheduling | FCFS, SSTF, SCAN, C-SCAN, seek optimization |
+| 08 | Process Fundamentals | Process states, PCB, fork/exec, IPC |
+
+---
 
 ### 1. Quick Review (10-15 min sessions)
 → **01_flashcards.md** + **01_flashcards_advanced.md**
